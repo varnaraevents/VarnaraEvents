@@ -1,0 +1,18 @@
+Create a modern, dynamic, and responsive website for Varnara Events, an Indian traditional-themed event management company with a logo featuring traditional elephants. The color palette should incorporate #710909, #340200, #8c0303, #e29907, and #ef9d26 to reflect the warmth and richness of Indian tradition.
+
+The homepage must include a dynamic, visually captivating slider in the hero section showcasing various event highlights and vibrant imagery. The site should feature these primary sections:
+
+About Us: Describe Varnara Events as a passionate, meticulous event management company specializing in creating bespoke, memorable events. Emphasize client collaboration, personalized planning, and seamless execution.
+
+Events: Highlight diverse event types managed by Varnara Events, including corporate conferences, product launches, weddings, birthdays, anniversaries, concerts, and entertainment shows, supported by a rich gallery of past events. develop individual pages for the Events Section, like corporate conferences, product launches, weddings, birthdays, anniversaries, concerts, and entertainment shows.
+
+Services: Present end-to-end event solutions such as event planning, venue management, design and décor, catering coordination, audio-visual setup, marketing and promotion, on-site execution, and post-event analysis. Use content adapted from the Navavarn Events website to show expertise.
+
+What We Offer: Showcase unique selling points like creative event concepts, detailed risk assessments with contingency planning, client-focused communication, and exceptional attention to detail.
+
+Contact Us: Implement a PHP-based contact form modal accessible from a contact button, collecting visitor name, email, phone, and message with proper input validation for improved lead capture.
+
+Additionally, integrate a chatbot system fixed at the bottom left corner for instant interaction, alongside clickable icons for WhatsApp, direct call, and email contact for easy customer communication. I want to launch my website on Diwali, so generate some launching celebration things too 
+
+The website should be fully responsive across devices, visually appealing, smooth in navigation, and consistent with Indian traditional aesthetics to create an elegant and trustworthy brand presence.
+
